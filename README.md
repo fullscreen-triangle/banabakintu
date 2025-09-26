@@ -1,4 +1,8 @@
-# S-Entropy Bayesian Neural Networks
+<h1 align="center">Banabakintu</h1>
+
+<p align="center">
+  <img src="assets/images/alejandro-barba-elvAJVysX8w-unsplash.jpg" alt="Logo" width="300"/>
+</p>
 
 ## Abstract
 
